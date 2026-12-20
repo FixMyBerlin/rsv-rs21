@@ -23,5 +23,8 @@ updates:
       # recharts is only used in shared/charts (FixMyBerlin/rsv-shared); a v3 migration has to happen there.
       - dependency-name: recharts
         update-types: ['version-update:semver-major']
+      # v1 reformats and fails on files in the shared submodule (FixMyBerlin/rsv-shared); adopt it there first.
+      - dependency-name: prettier-plugin-astro
+        update-types: ['version-update:semver-major']
       # 0.4.13+ sorts imports differently and would reformat files in the shared submodule.
       - dependency-name: prettier-plugin-astro-organize-imports
