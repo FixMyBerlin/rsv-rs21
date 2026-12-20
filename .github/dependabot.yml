@@ -35,5 +35,8 @@ updates:
       # v6 needs setWorkerUrl and the map code lives in the shared submodule (FixMyBerlin/rsv-shared).
       - dependency-name: maplibre-gl
         update-types: ['version-update:semver-major']
+      # Keep the Node typings on the runtime line (.nvmrc is lts/*), not on the newest Node major.
+      - dependency-name: '@types/node'
+        update-types: ['version-update:semver-major']
       # 0.4.13+ sorts imports differently and would reformat files in the shared submodule.
       - dependency-name: prettier-plugin-astro-organize-imports
