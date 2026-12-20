@@ -32,5 +32,8 @@ updates:
       # v3 needs eslint 10, which eslint-plugin-jsx-a11y and @typescript-eslint/parser do not support yet; npm ci fails.
       - dependency-name: eslint-plugin-astro
         update-types: ['version-update:semver-major']
+      # v6 needs setWorkerUrl and the map code lives in the shared submodule (FixMyBerlin/rsv-shared).
+      - dependency-name: maplibre-gl
+        update-types: ['version-update:semver-major']
       # 0.4.13+ sorts imports differently and would reformat files in the shared submodule.
       - dependency-name: prettier-plugin-astro-organize-imports
